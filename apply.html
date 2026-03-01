@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apply - Family Mexicano</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+  <div class="logo">
+    <img src="assets/logo.png" alt="Family Mexicano Logo">
+  </div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="members.html">members</a></li>
+    <li><a href="apply.html">Join Family</a></li>
+  </ul>
+</nav>
+</section>
+
+<section class="apply-section">
+
+<form id="apply-form" action="https://formsubmit.co/yahyajabnouni122@gmail.com" method="POST">
+
+  <div class="input-group">
+    <label>Discord ID</label>
+    <input type="text" name="discord_id" required>
+  </div>
+
+  <div class="input-group">
+    <label>Discord Name</label>
+    <input type="text" name="discord_name" required>
+  </div>
+
+  <div class="input-group">
+    <label>Name IRL</label>
+    <input type="text" name="name_irl" required>
+  </div>
+
+  <div class="input-group">
+    <label>Age IRL</label>
+    <input type="number" name="age_irl" required>
+  </div>
+
+  <div class="input-group">
+    <label>Name RP</label>
+    <input type="text" name="name_rp" required>
+  </div>
+
+  <div class="input-group">
+    <label>Have you played in Family before?</label>
+    <textarea name="played_before" required></textarea>
+  </div>
+
+  <div class="input-group">
+    <label>Phone or Pc player?</label>
+    <select name="device" required>
+      <option value="phone">Phone Player</option>
+      <option value="pc">PC Player</option>
+    </select>
+  </div>
+
+  <div class="input-group">
+    <label>Character Backstory</label>
+    <textarea name="character_backstory" required></textarea>
+  </div>
+
+  <div class="input-group">
+    <label>What is your definition of Roleplay</label>
+    <textarea name="roleplay_definition" required></textarea>
+  </div>
+
+  <div class="input-group">
+    <label>Mass RP</label>
+    <textarea name="mass_rp" required></textarea>
+  </div>
+
+  <div class="input-group">
+    <label>Value of Life</label>
+    <textarea name="value_of_life" required></textarea>
+  </div>
+
+  <div class="input-group">
+    <label>Team Kill</label>
+    <textarea name="team_kill" required></textarea>
+  </div>
+
+  <div class="input-group">
+    <label>A3ml Scene Feha Lfails Hedhom (Clear Shot / Force RP / Meta Gaming)</label>
+    <textarea name="scene_fail1" required></textarea>
+  </div>
+
+  <div class="input-group">
+    <label>A3ml Scene Feha Lfails Hedhom (Free infos / Coherence RP / Power Gaming)</label>
+    <textarea name="scene_fail2" required></textarea>
+  </div>
+
+  <div class="input-group">
+    <label>A3ml Scene Feha Lfails Hedhom (Meta gaming + Free loot + Dm + Combat Logging)</label>
+    <textarea name="scene_fail3" required></textarea>
+  </div>
+
+  <!-- حقول Formsubmit الإضافية -->
+  <input type="hidden" name="_subject" value="New Family Application">
+  <input type="hidden" name="_captcha" value="false">
+
+  <button type="submit" class="btn">Submit Application</button>
+
+</form>
+</section>
+
+<footer class="custom-footer">
+  <p>© 2025 Family Mexicano</p>
+</footer>
+
+
+<script>
+const form = document.getElementById('apply-form');
+
+form.addEventListener('submit', function(e) {
+  e.preventDefault(); // منع إعادة تحميل الصفحة تلقائيًا
+
+  // إرسال البيانات إلى Formsubmit
+  fetch(form.action, {
+    method: form.method,
+    body: new FormData(form),
+  })
+  .then(response => {
+    // بعد الإرسال، إعادة المستخدم إلى الصفحة الرئيسية
+    window.location.href = "index.html";
+  })
+  .catch(error => {
+    alert("حدث خطأ أثناء الإرسال، حاول مرة أخرى.");
+    console.error(error);
+  });
+});
+</script>
+</body>
+
+</html>
